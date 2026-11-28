@@ -1,0 +1,21 @@
+{
+  "name": "deptriage-beta-demo",
+  "version": "1.0.0",
+  "description": "Minimal Node.js + Fastify demonstration project for DepTriage testing",
+  "private": true,
+  "main": "src/server.js",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/server.test.js"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "legacy-parser": "2.4.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "legacy-parser",
+  "version": "2.4.0",
+  "description": "Local workspace parser package for DepTriage testing",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
